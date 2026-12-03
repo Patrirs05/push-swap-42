@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   radix_sort.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: patrirod <patrirod@student.42.fr>          +#+  +:+       +#+        */
+/*   By: fraalons <fraalons@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 16:04:45 by patrirod          #+#    #+#             */
-/*   Updated: 2026/11/22 19:33:51 by patrirod         ###   ########.fr       */
+/*   Updated: 2026/12/03 19:44:40 by fraalons         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,7 +43,7 @@ void	radix_sort_pass(t_stack **stack_a, t_stack **stack_b, int bit, int size)
 	i = 0;
 	while (i < size)
 	{
-		(*stack_a)->index;
+		//(*stack_a)->index;
 		if(((*stack_a)->index >> bit) & 1 == 0)
 			pb(stack_a, stack_b);
 		else
@@ -63,6 +63,7 @@ void	sort_radix(t_stack **stack_a, t_stack **stack_b)
 	size = stack_size(*stack_a);
 	index_stack_a(*stack_a, size);
 	max_bits = get_max_bits(*stack_a);
+	bit = 0;
 	while (bit < max_bits)
 	{
 		radix_sort_pass(stack_a, stack_b, bit, size);
