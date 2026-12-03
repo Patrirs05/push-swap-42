@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_all_chunks.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: patrirod <patrirod@student.42.fr>          +#+  +:+       +#+        */
+/*   By: fraalons <fraalons@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 10:53:34 by patrirod          #+#    #+#             */
-/*   Updated: 2026/11/22 13:24:19 by patrirod         ###   ########.fr       */
+/*   Updated: 2026/12/03 19:33:24 by fraalons         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -124,7 +124,10 @@ void	return_to_a(t_stack **stack_a, t_stack **stack_b)
 {
 	int	pos;
 
-	pos = find_max_index_position(stack_b);
-	bring_max_to_top(stack_b, pos);
-	pa(stack_a, stack_b);
+	while (!stack_b)
+	{
+		pos = find_max_index_position(stack_b);
+		bring_max_to_top(stack_b, pos);
+		pa(stack_a, stack_b);
+	}
 }
