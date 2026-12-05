@@ -12,7 +12,7 @@
 
 #include "push_swap.h"
 
-void	swap(struct s_node **stack)
+void	swap(t_stack **stack)
 {
 	struct s_node	*first;
 	struct s_node	*second;
@@ -30,7 +30,7 @@ void	swap(struct s_node **stack)
 	*stack = second;
 }
 
-/*void	swap(struct s_node **stack)
+/*void	swap(t_stack **stack)
 {
 	struct s_node	*first;
 	struct s_node	*second;
@@ -53,7 +53,7 @@ void	swap(struct s_node **stack)
 	*stack = second
 }*/
 
-void	push(struct s_node **from, struct s_node **to)
+void	push(t_stack **from, t_stack **to)
 {
 	struct s_node	*node;
 
@@ -71,7 +71,7 @@ void	push(struct s_node **from, struct s_node **to)
 }
 
 /*
-void	push(struct s_node **from, struct s_node **to)
+void	push(t_stack **from, t_stack **to)
 {
 	struct s_node	*node;
 
@@ -97,7 +97,7 @@ void	push(struct s_node **from, struct s_node **to)
 }
 */
 
-void	rotate(struct s_node **stack)
+void	rotate(t_stack **stack)
 {
 	struct s_node	*first;
 	struct s_node	*last;
@@ -115,7 +115,7 @@ void	rotate(struct s_node **stack)
 	first->next = NULL;
 }
 
-/*void	rotate(struct s_node **stack)
+/*void	rotate(t_stack **stack)
 {
 	struct s_node	*first;
 	struct s_node	*last;
@@ -138,7 +138,7 @@ void	rotate(struct s_node **stack)
 }
 */
 
-void	revers_rotate(struct s_node **stack)
+void	revers_rotate(t_stack **stack)
 {
 	struct s_node	*last;
 
@@ -154,7 +154,7 @@ void	revers_rotate(struct s_node **stack)
 	*stack = last;
 }
 
-/*void	revers_rotate(struct s_node **stack)
+/*void	revers_rotate(t_stack **stack)
 {
 	struct s_node	*last;
 

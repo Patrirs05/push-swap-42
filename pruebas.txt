@@ -1,0 +1,24 @@
+Para poder comprobar si tu programa ordena bien (OK / KO), necesitas el binario checker_linux que viene en la intranet de 42 (en la página del proyecto Push_swap, arriba a la derecha junto al PDF).
+1. Descárgalo y mételo en la raíz de tu carpeta push_swap (¡recuerda borrarlo o añadirlo al .gitignore antes de hacer git push final para no subir binarios!).
+2. Dale permisos de ejecución en la terminal:
+chmod +x checker_linux
+
+Pruebas unitarias
+100 numeros aleatorios
+ARG=$(shuf -i 0-999 -n 100 | tr '\n' ' '); ./push_swap $ARG | ./checker_linux $ARG
+
+Contar movimientos con 100 números:
+ARG=$(shuf -i 0-999 -n 100 | tr '\n' ' '); ./push_swap $ARG | wc -l
+
+500 numeros aleatorios
+ARG=$(shuf -i 0-9999 -n 500 | tr '\n' ' '); ./push_swap $ARG | ./checker_linux $ARG
+
+Contar movimientos con 500 números:
+ARG=$(shuf -i 0-9999 -n 500 | tr '\n' ' '); ./push_swap $ARG | wc -l
+
+Pruebas masivas
+100 numeros
+MAX=0; TOTAL=0; KO=0; for i in $(seq 1 100); do ARG=$(shuf -i 0-999 -n 100 | tr '\n' ' '); OUT=$(./push_swap $ARG); RES=$(echo "$OUT" | ./checker_linux $ARG); OPS=$(echo "$OUT" | wc -l); if [ "$RES" != "OK" ]; then KO=$((KO+1)); echo "KO en: $ARG"; fi; if [ "$OPS" -gt "$MAX" ]; then MAX=$OPS; fi; TOTAL=$((TOTAL+OPS)); done; echo "Fallos (KO): $KO | Media ops: $((TOTAL/100)) | Máximo ops: $MAX"
+
+500 numeros
+MAX=0; TOTAL=0; KO=0; for i in $(seq 1 50); do ARG=$(shuf -i 0-9999 -n 500 | tr '\n' ' '); OUT=$(./push_swap $ARG); RES=$(echo "$OUT" | ./checker_linux $ARG); OPS=$(echo "$OUT" | wc -l); if [ "$RES" != "OK" ]; then KO=$((KO+1)); echo "KO en test $i"; fi; if [ "$OPS" -gt "$MAX" ]; then MAX=$OPS; fi; TOTAL=$((TOTAL+OPS)); done; echo "Fallos (KO): $KO | Media ops: $((TOTAL/50)) | Máximo ops: $MAX"

@@ -12,7 +12,7 @@
 
 #include "push_swap.h"
 
-void	adaptive_sort(t_stack **stack_a, t_stack **stack_b)
+void	adaptive_sort(t_stack **stack_a, t_stack **stack_b, t_config *cfg)
 {
 	double	disorder;
 
@@ -20,9 +20,9 @@ void	adaptive_sort(t_stack **stack_a, t_stack **stack_b)
 	if (disorder == 0.0)
 		return ;
 	else if (disorder < 0.2)
-		sort_simple(stack_a, stack_b);
+		selection_sort(stack_a, stack_b, cfg);
 	else if (disorder < 0.5)
-		sort_medium(stack_a, stack_b);
+		sort_with_chunks(stack_a, stack_b, cfg);
 	else
-		sort_radix(stack_a, stack_b);
+		sort_radix(stack_a, stack_b, cfg);
 }

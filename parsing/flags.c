@@ -22,7 +22,7 @@ int		ft_strcmp(char *s1, char *s2)
 	return ((unsigned char) s1[i] - (unsigned char) s2[i]);
 }
 
-int		is_strategy_flag(char *str, struct s_config *cfg)
+int		is_strategy_flag(char *str, t_config *cfg)
 {
 	if (!ft_strcmp(str, "--simple"))
 	{
@@ -47,7 +47,7 @@ int		is_strategy_flag(char *str, struct s_config *cfg)
 	return (0);
 }
 
-int		is_flag(char *str, struct s_config *cfg)
+int		is_flag(char *str, t_config *cfg)
 {
 	if (is_strategy_flag(str, cfg))
 		return (1);
@@ -58,4 +58,3 @@ int		is_flag(char *str, struct s_config *cfg)
 	}
 	return (0);
 }
-

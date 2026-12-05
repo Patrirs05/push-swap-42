@@ -68,7 +68,7 @@ long long	ft_atoi_safe(char *str, int *error)
 	return (res * sign);
 }
 
-int	duplicate(struct s_node *stack, int n)
+int	duplicate(t_stack *stack, int n)
 {
 	while (stack)
 	{
@@ -79,7 +79,7 @@ int	duplicate(struct s_node *stack, int n)
 	return (0);
 }
 
-int	add_number(struct s_node **stack, char *str)
+int	add_number(t_stack **stack, char *str)
 {
 	long long		n;
 	int				error;

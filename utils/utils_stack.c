@@ -12,7 +12,7 @@
 
 #include "push_swap.h"
 
-struct s_node	*ft_new_node(int n)
+t_stack	*ft_new_node(int n)
 {
 	struct s_node	*node;
 
@@ -25,7 +25,7 @@ struct s_node	*ft_new_node(int n)
 	return (node);
 }
 
-void	add_back(struct s_node **stack, struct s_node *new)
+void	add_back(t_stack **stack, t_stack *new)
 {
 	struct s_node	*last;
 
@@ -41,7 +41,7 @@ void	add_back(struct s_node **stack, struct s_node *new)
 	new->prev = last;
 }
 
-void	free_stack(struct s_node **stack)
+void	free_stack(t_stack **stack)
 {
 	struct s_node	*tmp;
 

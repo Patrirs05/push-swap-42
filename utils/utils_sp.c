@@ -12,33 +12,58 @@
 
 #include "push_swap.h"
 
-void	sa(struct s_node **a)
+void	sa(t_stack **a, t_config *cfg)
 {
 	swap(a);
 	write(1, "sa\n", 3);
+	if (cfg)
+	{
+		cfg->sa_count++;
+		cfg->total_ops++;
+	}
 }
 
-void	sb(struct s_node **b)
+void	sb(t_stack **b, t_config *cfg)
 {
 	swap(b);
 	write(1, "sb\n", 3);
+	if (cfg)
+	{
+		cfg->sb_count++;
+		cfg->total_ops++;
+	}
 }
 
-void	ss(struct s_node **a, struct s_node **b)
+void	ss(t_stack **a, t_stack **b, t_config *cfg)
 {
 	swap(a);
 	swap(b);
 	write(1, "ss\n", 3);
+	if (cfg)
+	{
+		cfg->ss_count++;
+		cfg->total_ops++;
+	}
 }
 
-void	pa(struct s_node **a, struct s_node **b)
+void	pa(t_stack **a, t_stack **b, t_config *cfg)
 {
 	push(b, a);
 	write(1, "pa\n", 3);
+	if (cfg)
+	{
+		cfg->pa_count++;
+		cfg->total_ops++;
+	}
 }
 
-void	pb(struct s_node **a, struct s_node **b)
+void	pb(t_stack **a, t_stack **b, t_config *cfg)
 {
 	push(a, b);
 	write(1, "pb\n", 3);
+	if (cfg)
+	{
+		cfg->pb_count++;
+		cfg->total_ops++;
+	}
 }

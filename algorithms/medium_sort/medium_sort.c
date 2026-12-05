@@ -13,9 +13,9 @@
 //Algoritmo intermedio: Orden basado en chunks (dividiendo en √n chunks)
 #include "push_swap.h"
 
-void	sort_with_chunks(t_stack **stack_a, t_stack **stack_b)
+void	sort_with_chunks(t_stack **stack_a, t_stack **stack_b, t_config *cfg)
 {
-	index_stack_a(stack_a, stack_size(*stack_a));
-	push_all_chunks(stack_a, stack_b);
-	return_to_a(stack_a, stack_b);
+	index_stack_a(*stack_a, stack_size(*stack_a));
+	push_all_chunks(stack_a, stack_b, cfg);
+	return_to_a(stack_a, stack_b, cfg);
 }

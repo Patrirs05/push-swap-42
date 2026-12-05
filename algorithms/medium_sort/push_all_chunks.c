@@ -35,7 +35,7 @@ int	get_chunk_size(int size)
 //El bucle principal de la primera fase. Controla el contador (count), obtiene 
 //el tamaño del chunk y corre un while (*stack_a) que va llamando a las 
 //operaciones de empuje y rotación.
-void	push_all_chunks(t_stack **stack_a, t_stack **stack_b)
+void	push_all_chunks(t_stack **stack_a, t_stack **stack_b, t_config *cfg)
 {
 	int		count;
 	int		chunk_size;
@@ -46,18 +46,18 @@ void	push_all_chunks(t_stack **stack_a, t_stack **stack_b)
 	{
 		if ((*stack_a)->index <= count)
 		{
-			pb(stack_a, stack_b);
+			pb(stack_a, stack_b, cfg);
 			count++;
 		}
 		else if ((*stack_a)->index < count + chunk_size)
 		{
-			pb(stack_a, stack_b);
-			rb(stack_b);
+			pb(stack_a, stack_b, cfg);
+			rb(stack_b, cfg);
 			count++;
 		}
 		else
 		{
-			ra(stack_a);
+			ra(stack_a, cfg);
 		}
 	}
 }
@@ -93,7 +93,7 @@ int	find_max_index_position(t_stack *stack_b)
 //Decide qué es más rápido: si la posición está en la mitad superior, ejecuta rb
 //en un bucle; si está en la mitad inferior, ejecuta rrb. Se detiene cuando el 
 //máximo está en la posición 0.
-void	bring_max_to_top(t_stack **stack_b, int max_pos)
+void	bring_max_to_top(t_stack **stack_b, int max_pos, t_config *cfg)
 {
 	int	size;
 	int steps;
@@ -104,7 +104,7 @@ void	bring_max_to_top(t_stack **stack_b, int max_pos)
 	{
 		while (max_pos > 0)
 		{
-			rb(stack_b);
+			rb(stack_b, cfg);
 			max_pos--;
 		}
 	}
@@ -112,7 +112,7 @@ void	bring_max_to_top(t_stack **stack_b, int max_pos)
 	{
 		while (steps > 0)
 		{
-			rrb(stack_b);
+			rrb(stack_b, cfg);
 			steps--;
 		}
 	}
@@ -120,14 +120,14 @@ void	bring_max_to_top(t_stack **stack_b, int max_pos)
 
 //El bucle principal de la segunda fase. Mientras B tenga elementos: llama a 
 //find_max_index_position, luego a bring_max_to_top, y finalmente ejecuta pa.
-void	return_to_a(t_stack **stack_a, t_stack **stack_b)
+void	return_to_a(t_stack **stack_a, t_stack **stack_b, t_config *cfg)
 {
 	int	pos;
 
-	while (!stack_b)
+	while (*stack_b)
 	{
-		pos = find_max_index_position(stack_b);
-		bring_max_to_top(stack_b, pos);
-		pa(stack_a, stack_b);
+		pos = find_max_index_position(*stack_b);
+		bring_max_to_top(stack_b, pos, cfg);
+		pa(stack_a, stack_b, cfg);
 	}
 }

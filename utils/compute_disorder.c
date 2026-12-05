@@ -12,7 +12,7 @@
 
 #include "push_swap.h"
 
-double	compute_disorder(struct s_node *a)
+double	compute_disorder(t_stack *a)
 {
 	struct s_node	*i;
 	struct s_node	*j;

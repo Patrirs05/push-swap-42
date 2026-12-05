@@ -36,7 +36,8 @@ int	get_max_bits(t_stack *stack)
 
 //ordenar toda una lista de números fijándose únicamente en una columna de dígitos a la vez
 //(por ejemplo, solo las unidades, o solo las decenas)
-void	radix_sort_pass(t_stack **stack_a, t_stack **stack_b, int bit, int size)
+void	radix_sort_pass(t_stack **stack_a, t_stack **stack_b, int bit, int size,
+	t_config *cfg)
 {
 	int	i;
 	
@@ -44,17 +45,17 @@ void	radix_sort_pass(t_stack **stack_a, t_stack **stack_b, int bit, int size)
 	while (i < size)
 	{
 		//(*stack_a)->index;
-		if(((*stack_a)->index >> bit) & 1 == 0)
-			pb(stack_a, stack_b);
+		if ((((*stack_a)->index >> bit) & 1) == 0)
+			pb(stack_a, stack_b, cfg);
 		else
-			ra(stack_a);
+			ra(stack_a, cfg);
 		i++;
 	}
 	while (*stack_b)
-		pa(stack_a, stack_b);
+		pa(stack_a, stack_b, cfg);
 }
 
-void	sort_radix(t_stack **stack_a, t_stack **stack_b)
+void	sort_radix(t_stack **stack_a, t_stack **stack_b, t_config *cfg)
 {
 	int	size;
 	int	max_bits;
@@ -66,7 +67,7 @@ void	sort_radix(t_stack **stack_a, t_stack **stack_b)
 	bit = 0;
 	while (bit < max_bits)
 	{
-		radix_sort_pass(stack_a, stack_b, bit, size);
+		radix_sort_pass(stack_a, stack_b, bit, size, cfg);
 		bit++;
 	}
 }

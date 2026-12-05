@@ -12,21 +12,36 @@
 
 #include "push_swap.h"
 
-void	rra(struct s_node **a)
+void	rra(t_stack **a, t_config *cfg)
 {
 	revers_rotate(a);
 	write(1, "rra\n", 4);
+	if (cfg)
+	{
+		cfg->rra_count++;
+		cfg->total_ops++;
+	}
 }
 
-void	rrb(struct s_node **b)
+void	rrb(t_stack **b, t_config *cfg)
 {
 	revers_rotate(b);
 	write(1, "rrb\n", 4);
+	if (cfg)
+	{
+		cfg->rrb_count++;
+		cfg->total_ops++;
+	}
 }
 
-void	rrr(struct s_node **a, struct s_node **b)
+void	rrr(t_stack **a, t_stack **b, t_config *cfg)
 {
 	revers_rotate(a);
 	revers_rotate(b);
 	write(1, "rrr\n", 4);
+	if (cfg)
+	{
+		cfg->rrr_count++;
+		cfg->total_ops++;
+	}
 }
