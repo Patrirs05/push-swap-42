@@ -6,15 +6,16 @@
 /*   By: patrirod <patrirod@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/27 13:20:37 by marvin            #+#    #+#             */
-/*   Updated: 2026/09/29 10:50:02 by patrirod         ###   ########.fr       */
+/*   Updated: 2026/10/04 18:47:47 by patrirod         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+//#include <stdio.h>
 
 //function compares the first n bytes (each interpreted as unsigned char) 
 //of the memory areas s1 and s2
-int	memcmp(const void *s1, const void *s2, size_t n)
+int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {
 	size_t				i;
 	const unsigned char	*str1;
@@ -33,3 +34,13 @@ int	memcmp(const void *s1, const void *s2, size_t n)
 	}
 	return (0);
 }
+/*int	main(void)
+{
+	printf("%d\n", ft_memcmp("Hola", "Hola", 4));
+	printf("%d\n", ft_memcmp("Hola", "Holi", 4));
+	printf("%d\n", ft_memcmp("Holi", "Hola", 4));
+	printf("%d\n", ft_memcmp("Hola", "Mundo", 4));
+	printf("%d\n", ft_memcmp("Hola", "Holi", 3));
+
+	return (0);
+}*/

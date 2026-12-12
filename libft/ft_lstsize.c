@@ -6,11 +6,12 @@
 /*   By: patrirod <patrirod@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/29 15:11:22 by patrirod          #+#    #+#             */
-/*   Updated: 2026/09/29 16:10:51 by patrirod         ###   ########.fr       */
+/*   Updated: 2026/10/04 18:45:45 by patrirod         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+//#include <stdio.h>
 
 //Counts the number of nodes in a list.
 unsigned int	ft_lstsize(t_list *lst)
@@ -29,3 +30,23 @@ unsigned int	ft_lstsize(t_list *lst)
 	}
 	return (count);
 }
+
+/*int	main(void)
+{
+	t_list	a;
+	t_list	b;
+	t_list	c;
+
+	a.content = "Hola";
+	a.next = &b;
+
+	b.content = "Mundo";
+	b.next = &c;
+
+	c.content = "42";
+	c.next = NULL;
+
+	printf("%u\n", ft_lstsize(&a));
+
+	return (0);
+}*/

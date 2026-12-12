@@ -134,7 +134,7 @@ El objetivo es evitar utilizar siempre el mismo algoritmo, aprovechando las cara
 
 ---
 
-## Compilación
+## Instrucciones
 
 Para compilar el proyecto:
 
@@ -293,6 +293,18 @@ done
 
 echo "Fallos (KO): $KO | Media ops: $((TOTAL/50)) | Máximo ops: $MAX"
 ```
+
+---
+
+## Recursos
+### Uso de inteligencia artificial
+
+Se ha utilizado una herramienta de inteligencia artificial como apoyo durante el desarrollo del proyecto. Su uso se ha limitado principalmente a:
+
+- Explicar y comparar los algoritmos `Selection Sort`, `Chunk Sort`, `Radix Sort` y el algoritmo adaptativo.
+- Ayudar a interpretar errores de compilación, revisar la lógica de las funciones y proponer posibles estrategias de depuración.
+- Revisar la organización de archivos, el `Makefile`, el tratamiento de errores y la documentación técnica.
+- Redactar y estructurar apartados del `README.md`, incluyendo las instrucciones de compilación y las pruebas masivas.
 
 ---
 

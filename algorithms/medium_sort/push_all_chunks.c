@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_all_chunks.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: fraalons <fraalons@student.42.fr>          +#+  +:+       +#+        */
+/*   By: patrirod <patrirod@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/22 10:53:34 by patrirod          #+#    #+#             */
-/*   Updated: 2026/12/03 19:33:24 by fraalons         ###   ########.fr       */
+/*   Updated: 2026/12/12 16:46:17 by patrirod         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -69,7 +69,7 @@ int	find_max_index_position(t_stack *stack_b)
 {
 	t_stack	*curr;
 	int		max_index;
-	int 	max_pos;
+	int		max_pos;
 	int		current_pos;
 
 	curr = stack_b;
@@ -96,7 +96,7 @@ int	find_max_index_position(t_stack *stack_b)
 void	bring_max_to_top(t_stack **stack_b, int max_pos, t_config *cfg)
 {
 	int	size;
-	int steps;
+	int	steps;
 
 	size = stack_size(*stack_b);
 	steps = size - max_pos;

@@ -6,11 +6,12 @@
 /*   By: patrirod <patrirod@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/29 11:03:49 by patrirod          #+#    #+#             */
-/*   Updated: 2026/09/29 11:59:05 by patrirod         ###   ########.fr       */
+/*   Updated: 2026/10/04 18:35:20 by patrirod         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+//#include <stdio.h>
 
 static size_t	ft_intlen(long nbr)
 {
@@ -60,3 +61,22 @@ char	*ft_itoa(int n)
 	}
 	return (str);
 }
+
+/*int	main(void)
+{
+	char	*str;
+
+	str = ft_itoa(12345);
+	printf("%s\n", str);
+	free(str);
+
+	str = ft_itoa(-12345);
+	printf("%s\n", str);
+	free(str);
+
+	str = ft_itoa(0);
+	printf("%s\n", str);
+	free(str);
+
+	return (0);
+}*/

@@ -6,11 +6,20 @@
 /*   By: patrirod <patrirod@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/29 12:00:15 by patrirod          #+#    #+#             */
-/*   Updated: 2026/09/29 12:15:32 by patrirod         ###   ########.fr       */
+/*   Updated: 2026/10/04 19:00:50 by patrirod         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+//#include <stdio.h>
+
+/*char	ft_upper(unsigned int i, char c)
+{
+	(void)i;
+	if (c >= 'a' && c <= 'z')
+		c = c - 32;
+	return (c);
+}*/
 
 //Applies the function ‘f’ to each character of the string
 //‘s’, passing its index as the first argument and the
@@ -36,3 +45,16 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	str[i] = '\0';
 	return (str);
 }
+
+/*int	main(void)
+{
+	char	*str;
+
+	str = ft_strmapi("hola mundo", ft_upper);
+
+	printf("%s\n", str);
+
+	free(str);
+
+	return (0);
+}*/

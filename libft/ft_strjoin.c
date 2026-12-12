@@ -6,11 +6,12 @@
 /*   By: patrirod <patrirod@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/28 10:45:00 by marvin            #+#    #+#             */
-/*   Updated: 2026/09/29 10:48:02 by patrirod         ###   ########.fr       */
+/*   Updated: 2026/10/04 18:57:20 by patrirod         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+//#include <stdio.h>
 
 //Allocates memory (using malloc(3)) and returns a new string formed
 //by the concatenation of 's1' and 's2'.
@@ -41,3 +42,18 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	str[i] = '\0';
 	return (str);
 }
+
+/*int	main(void)
+{
+	char	*str;
+
+	str = ft_strjoin("Hola ", "mundo");
+	if (!str)
+		return (1);
+
+	printf("%s\n", str);
+
+	free(str);
+
+	return (0);
+}*/

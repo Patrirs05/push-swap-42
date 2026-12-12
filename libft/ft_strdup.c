@@ -6,11 +6,12 @@
 /*   By: patrirod <patrirod@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/27 20:23:54 by marvin            #+#    #+#             */
-/*   Updated: 2026/09/29 10:48:25 by patrirod         ###   ########.fr       */
+/*   Updated: 2026/10/04 18:56:04 by patrirod         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+//#include <stdio.h>
 
 //function returns a pointer to a new string which is a 
 //duplicate of the string s.
@@ -34,3 +35,17 @@ char	*ft_strdup(const char *s1)
 	}
 	return (dup);
 }
+
+/*int	main(void)
+{
+	char	*str;
+
+	str = ft_strdup("Hola mundo");
+
+	printf("Original: %s\n", "Hola mundo");
+	printf("Copia: %s\n", str);
+
+	free(str);
+
+	return (0);
+}*/

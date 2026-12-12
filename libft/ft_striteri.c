@@ -6,11 +6,12 @@
 /*   By: patrirod <patrirod@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/29 12:16:18 by patrirod          #+#    #+#             */
-/*   Updated: 2026/09/29 12:34:20 by patrirod         ###   ########.fr       */
+/*   Updated: 2026/10/04 18:56:41 by patrirod         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+//#include <stdio.h>
 
 //Apply the function ‘f’ to each character of the string ‘s’, passing 
 //as parameters the index of each character within ‘s’ and the address 
@@ -28,3 +29,22 @@ void	ft_striteri(char *s, void (*f)(unsigned int, char*))
 		i++;
 	}
 }
+/*void	ft_upper(unsigned int i, char *c)
+{
+	(void)i;
+	if (*c >= 'a' && *c <= 'z')
+		*c = *c - 32;
+}
+
+int	main(void)
+{
+	char	str[] = "hola mundo";
+
+	printf("Antes: %s\n", str);
+
+	ft_striteri(str, ft_upper);
+
+	printf("Después: %s\n", str);
+
+	return (0);
+}*/

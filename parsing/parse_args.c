@@ -6,7 +6,7 @@
 /*   By: patrirod <patrirod@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 18:10:30 by patrirod          #+#    #+#             */
-/*   Updated: 2026/11/20 18:10:33 by patrirod         ###   ########.fr       */
+/*   Updated: 2026/12/12 16:06:20 by patrirod         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,25 +53,3 @@ t_stack	*parse_args(int argc, char **argv, t_config *cfg)
 	}
 	return (stack);
 }
-
-
-
-/*t_stack	*parse_args(int argc, char **argv)
-{
-	struct s_node	*stack;
-	int				i;
-
-	stack = NULL;
-	i = 1;
-	while (i < argc)
-	{
-		if (!add_number(&stack, argv[i]))
-		{
-			free_stack(&stack);
-			write(2, "Error\n", 6);
-			return (NULL);
-		}
-		i++;
-	}
-	return (stack);
-}*/

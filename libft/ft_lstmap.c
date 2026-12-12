@@ -3,14 +3,40 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstmap.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: marvin <marvin@student.42.fr>              +#+  +:+       +#+        */
+/*   By: patrirod <patrirod@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/30 08:57:13 by marvin            #+#    #+#             */
-/*   Updated: 2026/09/30 08:57:13 by marvin           ###   ########.fr       */
+/*   Updated: 2026/10/04 18:43:15 by patrirod         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+//#include <stdio.h>
+
+/*void	*upper(void *content)
+{
+	char	*str;
+	char	*new;
+	int		i;
+
+	str = (char *)content;
+	new = malloc(6);
+	if (!new)
+		return (NULL);
+	i = 0;
+	while (str[i])
+	{
+		new[i] = toupper(str[i]);
+		i++;
+	}
+	new[i] = '\0';
+	return (new);
+}
+
+void	del(void *content)
+{
+	free(content);
+}*/
 
 //Iterate over the list ‘lst’ and apply the function ‘f’ to the
 //content of each node. Create a resulting list by successively applying the
@@ -20,7 +46,7 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {
 	t_list	*lst_new;
 	t_list	*node_new;
-	void 	*content_new;
+	void	*content_new;
 
 	if (!lst || !f || !del)
 		return (NULL);
@@ -40,3 +66,30 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	}
 	return (lst_new);
 }
+
+/*int	main(void)
+{
+	t_list	a;
+	t_list	b;
+	t_list	c;
+	t_list	*new_list;
+
+	a.content = "hola";
+	a.next = &b;
+
+	b.content = "mundo";
+	b.next = &c;
+
+	c.content = "libft";
+	c.next = NULL;
+
+	new_list = ft_lstmap(&a, upper, del);
+
+	while (new_list)
+	{
+		printf("%s\n", (char *)new_list->content);
+		new_list = new_list->next;
+	}
+
+	return (0);
+}*/

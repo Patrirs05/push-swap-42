@@ -6,11 +6,12 @@
 /*   By: patrirod <patrirod@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/28 11:48:01 by marvin            #+#    #+#             */
-/*   Updated: 2026/09/29 10:49:49 by patrirod         ###   ########.fr       */
+/*   Updated: 2026/10/04 18:55:04 by patrirod         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+//#include <stdio.h>
 
 static size_t	ft_count_words(char const *s, char c)
 {
@@ -83,3 +84,24 @@ char	**ft_split(char const *s, char c)
 		return (NULL);
 	return (ft_allocate_words(words, s, c));
 }
+
+/*int	main(void)
+{
+	char	**words;
+	int		i;
+
+	words = ft_split("Hola mundo 42", ' ');
+	if (!words)
+		return (1);
+
+	i = 0;
+	while (words[i])
+	{
+		printf("%s\n", words[i]);
+		free(words[i]);
+		i++;
+	}
+	free(words);
+
+	return (0);
+}*/

@@ -6,11 +6,12 @@
 /*   By: patrirod <patrirod@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/29 10:39:53 by patrirod          #+#    #+#             */
-/*   Updated: 2026/09/29 10:39:59 by patrirod         ###   ########.fr       */
+/*   Updated: 2026/10/04 18:58:44 by patrirod         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+//#include <stdio.h>
 
 size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 {
@@ -29,3 +30,13 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 	dst[i] = '\0';
 	return (len);
 }
+
+/*int	main(void)
+{
+	char	str[20];
+
+	printf("Longitud: %zu\n", ft_strlcpy(str, "Hola mundo", 20));
+	printf("Resultado: %s\n", str);
+
+	return (0);
+}*/

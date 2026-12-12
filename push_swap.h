@@ -6,7 +6,7 @@
 /*   By: patrirod <patrirod@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 18:09:07 by patrirod          #+#    #+#             */
-/*   Updated: 2026/11/22 16:10:28 by patrirod         ###   ########.fr       */
+/*   Updated: 2026/12/12 18:54:31 by patrirod         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,7 @@ typedef struct s_config
 	int			strategy;
 	int			bench;
 	int			error;
-	double 		disorder;
+	double		disorder;
 	int			total_ops;
 	int			ra_count;
 	int			rb_count;
@@ -103,14 +103,17 @@ void			sort_with_chunks(t_stack **stack_a, t_stack **stack_b,
 //complex_alg
 int				get_max_bits(t_stack *stack);
 void			radix_sort_pass(t_stack **stack_a,
-					t_stack **stack_b, int bit, int size, t_config *cfg);
+					t_stack **stack_b, int bit, t_config *cfg);
 void			sort_radix(t_stack **stack_a, t_stack **stack_b,
 					t_config *cfg);
+//small_alg
+void			sort_small(t_stack **a, t_stack **b, t_config *cfg);
 //adaptive_alg
 double			compute_disorder(t_stack *a);
 void			adaptive_sort(t_stack **stack_a, t_stack **stack_b,
 					t_config *cfg);
 //bench
 void			print_bench(t_config *cfg);
-void 			init_config(t_config *cfg);
+void			init_config(t_config *cfg);
+
 #endif

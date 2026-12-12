@@ -6,13 +6,13 @@
 /*   By: patrirod <patrirod@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 18:10:43 by patrirod          #+#    #+#             */
-/*   Updated: 2026/11/20 18:10:44 by patrirod         ###   ########.fr       */
+/*   Updated: 2026/12/12 16:52:54 by patrirod         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-int		ft_strcmp(char *s1, char *s2)
+int	ft_strcmp(char *s1, char *s2)
 {
 	int		i;
 
@@ -22,7 +22,7 @@ int		ft_strcmp(char *s1, char *s2)
 	return ((unsigned char) s1[i] - (unsigned char) s2[i]);
 }
 
-int		is_strategy_flag(char *str, t_config *cfg)
+int	is_strategy_flag(char *str, t_config *cfg)
 {
 	if (!ft_strcmp(str, "--simple"))
 	{
@@ -47,7 +47,7 @@ int		is_strategy_flag(char *str, t_config *cfg)
 	return (0);
 }
 
-int		is_flag(char *str, t_config *cfg)
+int	is_flag(char *str, t_config *cfg)
 {
 	if (is_strategy_flag(str, cfg))
 		return (1);

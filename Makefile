@@ -21,6 +21,7 @@ SRCS = main.c \
 	algorithms/adaptive_sort.c \
 	algorithms/radix_sort.c \
 	algorithms/simple_sort.c \
+	algorithms/small_sort.c \
 	algorithms/medium_sort/index.c \
 	algorithms/medium_sort/medium_sort.c \
 	algorithms/medium_sort/push_all_chunks.c

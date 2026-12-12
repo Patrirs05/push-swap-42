@@ -6,11 +6,12 @@
 /*   By: patrirod <patrirod@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/27 13:04:49 by marvin            #+#    #+#             */
-/*   Updated: 2026/09/29 10:50:36 by patrirod         ###   ########.fr       */
+/*   Updated: 2026/10/04 18:46:27 by patrirod         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+//#include <stdio.h>
 
 //function scans the initial n bytes of the memory area pointed to by s 
 //for the first instance of c.
@@ -23,8 +24,6 @@ void	*ft_memchr(const void *s, int c, size_t n)
 
 	i = 0;
 	str = (const unsigned char *)s;
-	if (n == 0)
-		return (NULL);
 	while (i < n)
 	{
 		if (str[i] == (unsigned char)c)
@@ -33,3 +32,16 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	}
 	return (NULL);
 }
+
+/*int	main(void)
+{
+	char	*str;
+
+	str = ft_memchr("Hola mundo", 'm', 10);
+	printf("%s\n", str);
+
+	str = ft_memchr("Hola mundo", 'z', 10);
+	printf("%s\n", str);
+
+	return (0);
+}*/

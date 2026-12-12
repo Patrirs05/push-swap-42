@@ -6,14 +6,15 @@
 /*   By: patrirod <patrirod@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/29 10:42:05 by patrirod          #+#    #+#             */
-/*   Updated: 2026/09/29 10:42:25 by patrirod         ###   ########.fr       */
+/*   Updated: 2026/10/04 19:04:01 by patrirod         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+//#include <stdio.h>
 
 //returns a pointer to the last occurrence of the character c in the string s
-char	*strrchr(const char *s, int c)
+char	*ft_strrchr(const char *s, int c)
 {
 	int	i;
 
@@ -26,3 +27,22 @@ char	*strrchr(const char *s, int c)
 	}
 	return (NULL);
 }
+
+/*int	main(void)
+{
+	char	*result;
+
+	result = ft_strrchr("Hola mundo", 'o');
+	printf("%s\n", result);
+
+	result = ft_strrchr("Hola mundo", 'a');
+	printf("%s\n", result);
+
+	result = ft_strrchr("Hola mundo", 'z');
+	printf("%s\n", result);
+
+	result = ft_strrchr("Hola mundo", '\0');
+	printf("%s\n", result);
+
+	return (0);
+}*/
