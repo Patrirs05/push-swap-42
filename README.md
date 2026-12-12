@@ -1,4 +1,4 @@
-*Este proyecto ha sido creado como parte del currículo de 42 por <fraalons>, <patrirod>*
+*Este proyecto ha sido creado como parte del currículo de 42 por fraalons, patrirod*
 
 # Push_swap
 
